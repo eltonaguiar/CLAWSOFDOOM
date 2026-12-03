@@ -1,6 +1,6 @@
 {
-  "generated_at_est": "2026-12-03T08:53:09 EST",
-  "generated_at_utc": "2026-12-03T13:53:09.379210+00:00",
+  "generated_at_est": "2026-12-03T09:09:11 EST",
+  "generated_at_utc": "2026-12-03T14:09:11.037111+00:00",
   "system": "CLAWS OF DOOM - Bulletproof Failover",
   "version": "3.2.1",
   "capital_base": 10000,
@@ -11,44 +11,44 @@
     "price_source": "coingecko",
     "prices": {
       "BTC": {
-        "price": 52569,
-        "change_24h_pct": -12.072940013189939
+        "price": 53057,
+        "change_24h_pct": -10.897775188775126
       },
       "ETH": {
-        "price": 1550.12,
-        "change_24h_pct": -7.615343413673359
+        "price": 1563.59,
+        "change_24h_pct": -6.313350987100795
       },
       "SOL": {
-        "price": 65.24,
-        "change_24h_pct": -9.862005910923028
+        "price": 66.14,
+        "change_24h_pct": -8.347941388413092
       },
       "BNB": {
-        "price": 511.26,
-        "change_24h_pct": -9.306481651808554
+        "price": 515.23,
+        "change_24h_pct": -8.18890513395631
       },
       "XRP": {
-        "price": 0.867747,
-        "change_24h_pct": -7.558328848402803
+        "price": 0.874006,
+        "change_24h_pct": -6.781391662371725
       },
       "DOGE": {
-        "price": 0.054621,
-        "change_24h_pct": -8.01944481055413
+        "price": 0.055165,
+        "change_24h_pct": -6.8272520344675955
       },
       "ADA": {
-        "price": 0.13757,
-        "change_24h_pct": -7.839278061926226
+        "price": 0.139169,
+        "change_24h_pct": -6.459654010103525
       },
       "AVAX": {
-        "price": 6.07,
-        "change_24h_pct": -6.983128309121814
+        "price": 6.13,
+        "change_24h_pct": -5.876483212426846
       },
       "LINK": {
-        "price": 8.49,
-        "change_24h_pct": -5.414376538424143
+        "price": 8.55,
+        "change_24h_pct": -4.433065812663957
       },
       "DOT": {
-        "price": 0.603845,
-        "change_24h_pct": -10.091613528254783
+        "price": 0.611295,
+        "change_24h_pct": -8.815766547656434
       }
     }
   },
@@ -62,7 +62,7 @@
   "confidence_formula": "confidence = base(0.55) + fear_bonus(0-0.15) + momentum_bonus(0-0.10). Max 0.80. Base is just above coin flip to be honest about uncertainty. Fear bonus scales with how extreme the Fear & Greed is. Momentum bonus scales with the size of the 24h price move.",
   "picks": [
     {
-      "id": "fear_BTC_20261203_0853",
+      "id": "fear_BTC_20261203_0909",
       "symbol": "BTC",
       "strategy": "extreme_fear",
       "strategy_name": "Extreme Fear Contrarian",
@@ -70,65 +70,21 @@
       "strategy_edge": "Mean reversion from retail panic selling",
       "direction": "LONG",
       "confidence": 0.68,
-      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.06(24h=-12.1%) = 0.68",
-      "entry_price": 52569,
-      "tp_price": 55723.14,
-      "sl_price": 49940.55,
+      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.05(24h=-10.9%) = 0.68",
+      "entry_price": 53057,
+      "tp_price": 56240.42,
+      "sl_price": 50404.15,
       "risk_reward_ratio": 1.2,
       "position_pct": 0.035,
-      "reason": "Fear & Greed = 13 (Extreme Fear), BTC -12.1% 24h",
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "reason": "Fear & Greed = 13 (Extreme Fear), BTC -10.9% 24h",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "data_source": "coingecko",
       "fg_value": 13,
       "fg_source": "alternative.me",
-      "change_24h_pct": -12.07
+      "change_24h_pct": -10.9
     },
     {
-      "id": "fear_SOL_20261203_0853",
-      "symbol": "SOL",
-      "strategy": "extreme_fear",
-      "strategy_name": "Extreme Fear Contrarian",
-      "strategy_description": "Buys when the Crypto Fear & Greed Index drops to 25 or below (Extreme Fear). Historically, extreme fear marks local bottoms because retail panic-sells while smart money accumulates. Backtest data (2018-2024) shows buying at F&G <= 20 yields a median 30-day return of +12% for BTC.",
-      "strategy_edge": "Mean reversion from retail panic selling",
-      "direction": "LONG",
-      "confidence": 0.67,
-      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.05(24h=-9.9%) = 0.67",
-      "entry_price": 65.24,
-      "tp_price": 69.1544,
-      "sl_price": 61.978,
-      "risk_reward_ratio": 1.2,
-      "position_pct": 0.035,
-      "reason": "Fear & Greed = 13 (Extreme Fear), SOL -9.9% 24h",
-      "timestamp_est": "2026-12-03T08:53:07 EST",
-      "data_source": "coingecko",
-      "fg_value": 13,
-      "fg_source": "alternative.me",
-      "change_24h_pct": -9.86
-    },
-    {
-      "id": "fear_BNB_20261203_0853",
-      "symbol": "BNB",
-      "strategy": "extreme_fear",
-      "strategy_name": "Extreme Fear Contrarian",
-      "strategy_description": "Buys when the Crypto Fear & Greed Index drops to 25 or below (Extreme Fear). Historically, extreme fear marks local bottoms because retail panic-sells while smart money accumulates. Backtest data (2018-2024) shows buying at F&G <= 20 yields a median 30-day return of +12% for BTC.",
-      "strategy_edge": "Mean reversion from retail panic selling",
-      "direction": "LONG",
-      "confidence": 0.67,
-      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.05(24h=-9.3%) = 0.67",
-      "entry_price": 511.26,
-      "tp_price": 541.94,
-      "sl_price": 485.7,
-      "risk_reward_ratio": 1.2,
-      "position_pct": 0.035,
-      "reason": "Fear & Greed = 13 (Extreme Fear), BNB -9.3% 24h",
-      "timestamp_est": "2026-12-03T08:53:07 EST",
-      "data_source": "coingecko",
-      "fg_value": 13,
-      "fg_source": "alternative.me",
-      "change_24h_pct": -9.31
-    },
-    {
-      "id": "fear_DOT_20261203_0853",
+      "id": "fear_DOT_20261203_0909",
       "symbol": "DOT",
       "strategy": "extreme_fear",
       "strategy_name": "Extreme Fear Contrarian",
@@ -136,43 +92,65 @@
       "strategy_edge": "Mean reversion from retail panic selling",
       "direction": "LONG",
       "confidence": 0.67,
-      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.05(24h=-10.1%) = 0.67",
-      "entry_price": 0.603845,
-      "tp_price": 0.640076,
-      "sl_price": 0.573653,
+      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-8.8%) = 0.67",
+      "entry_price": 0.611295,
+      "tp_price": 0.647973,
+      "sl_price": 0.58073,
       "risk_reward_ratio": 1.2,
       "position_pct": 0.035,
-      "reason": "Fear & Greed = 13 (Extreme Fear), DOT -10.1% 24h",
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "reason": "Fear & Greed = 13 (Extreme Fear), DOT -8.8% 24h",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "data_source": "coingecko",
       "fg_value": 13,
       "fg_source": "alternative.me",
-      "change_24h_pct": -10.09
+      "change_24h_pct": -8.82
     },
     {
-      "id": "fear_ETH_20261203_0853",
-      "symbol": "ETH",
+      "id": "fear_SOL_20261203_0909",
+      "symbol": "SOL",
       "strategy": "extreme_fear",
       "strategy_name": "Extreme Fear Contrarian",
       "strategy_description": "Buys when the Crypto Fear & Greed Index drops to 25 or below (Extreme Fear). Historically, extreme fear marks local bottoms because retail panic-sells while smart money accumulates. Backtest data (2018-2024) shows buying at F&G <= 20 yields a median 30-day return of +12% for BTC.",
       "strategy_edge": "Mean reversion from retail panic selling",
       "direction": "LONG",
       "confidence": 0.66,
-      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-7.6%) = 0.66",
-      "entry_price": 1550.12,
-      "tp_price": 1643.13,
-      "sl_price": 1472.61,
+      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-8.3%) = 0.66",
+      "entry_price": 66.14,
+      "tp_price": 70.1084,
+      "sl_price": 62.833,
       "risk_reward_ratio": 1.2,
       "position_pct": 0.035,
-      "reason": "Fear & Greed = 13 (Extreme Fear), ETH -7.6% 24h",
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "reason": "Fear & Greed = 13 (Extreme Fear), SOL -8.3% 24h",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "data_source": "coingecko",
       "fg_value": 13,
       "fg_source": "alternative.me",
-      "change_24h_pct": -7.62
+      "change_24h_pct": -8.35
     },
     {
-      "id": "fear_XRP_20261203_0853",
+      "id": "fear_BNB_20261203_0909",
+      "symbol": "BNB",
+      "strategy": "extreme_fear",
+      "strategy_name": "Extreme Fear Contrarian",
+      "strategy_description": "Buys when the Crypto Fear & Greed Index drops to 25 or below (Extreme Fear). Historically, extreme fear marks local bottoms because retail panic-sells while smart money accumulates. Backtest data (2018-2024) shows buying at F&G <= 20 yields a median 30-day return of +12% for BTC.",
+      "strategy_edge": "Mean reversion from retail panic selling",
+      "direction": "LONG",
+      "confidence": 0.66,
+      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-8.2%) = 0.66",
+      "entry_price": 515.23,
+      "tp_price": 546.14,
+      "sl_price": 489.47,
+      "risk_reward_ratio": 1.2,
+      "position_pct": 0.035,
+      "reason": "Fear & Greed = 13 (Extreme Fear), BNB -8.2% 24h",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
+      "data_source": "coingecko",
+      "fg_value": 13,
+      "fg_source": "alternative.me",
+      "change_24h_pct": -8.19
+    },
+    {
+      "id": "fear_XRP_20261203_0909",
       "symbol": "XRP",
       "strategy": "extreme_fear",
       "strategy_name": "Extreme Fear Contrarian",
@@ -180,21 +158,21 @@
       "strategy_edge": "Mean reversion from retail panic selling",
       "direction": "LONG",
       "confidence": 0.66,
-      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-7.6%) = 0.66",
-      "entry_price": 0.867747,
-      "tp_price": 0.919812,
-      "sl_price": 0.82436,
+      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.03(24h=-6.8%) = 0.66",
+      "entry_price": 0.874006,
+      "tp_price": 0.926446,
+      "sl_price": 0.830306,
       "risk_reward_ratio": 1.2,
       "position_pct": 0.035,
-      "reason": "Fear & Greed = 13 (Extreme Fear), XRP -7.6% 24h",
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "reason": "Fear & Greed = 13 (Extreme Fear), XRP -6.8% 24h",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "data_source": "coingecko",
       "fg_value": 13,
       "fg_source": "alternative.me",
-      "change_24h_pct": -7.56
+      "change_24h_pct": -6.78
     },
     {
-      "id": "fear_DOGE_20261203_0853",
+      "id": "fear_DOGE_20261203_0909",
       "symbol": "DOGE",
       "strategy": "extreme_fear",
       "strategy_name": "Extreme Fear Contrarian",
@@ -202,40 +180,62 @@
       "strategy_edge": "Mean reversion from retail panic selling",
       "direction": "LONG",
       "confidence": 0.66,
-      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-8.0%) = 0.66",
-      "entry_price": 0.054621,
-      "tp_price": 0.057898,
-      "sl_price": 0.05189,
+      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.03(24h=-6.8%) = 0.66",
+      "entry_price": 0.055165,
+      "tp_price": 0.058475,
+      "sl_price": 0.052407,
       "risk_reward_ratio": 1.2,
       "position_pct": 0.035,
-      "reason": "Fear & Greed = 13 (Extreme Fear), DOGE -8.0% 24h",
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "reason": "Fear & Greed = 13 (Extreme Fear), DOGE -6.8% 24h",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "data_source": "coingecko",
       "fg_value": 13,
       "fg_source": "alternative.me",
-      "change_24h_pct": -8.02
+      "change_24h_pct": -6.83
     },
     {
-      "id": "fear_ADA_20261203_0853",
+      "id": "fear_ETH_20261203_0909",
+      "symbol": "ETH",
+      "strategy": "extreme_fear",
+      "strategy_name": "Extreme Fear Contrarian",
+      "strategy_description": "Buys when the Crypto Fear & Greed Index drops to 25 or below (Extreme Fear). Historically, extreme fear marks local bottoms because retail panic-sells while smart money accumulates. Backtest data (2018-2024) shows buying at F&G <= 20 yields a median 30-day return of +12% for BTC.",
+      "strategy_edge": "Mean reversion from retail panic selling",
+      "direction": "LONG",
+      "confidence": 0.65,
+      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.03(24h=-6.3%) = 0.65",
+      "entry_price": 1563.59,
+      "tp_price": 1657.41,
+      "sl_price": 1485.41,
+      "risk_reward_ratio": 1.2,
+      "position_pct": 0.035,
+      "reason": "Fear & Greed = 13 (Extreme Fear), ETH -6.3% 24h",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
+      "data_source": "coingecko",
+      "fg_value": 13,
+      "fg_source": "alternative.me",
+      "change_24h_pct": -6.31
+    },
+    {
+      "id": "fear_ADA_20261203_0909",
       "symbol": "ADA",
       "strategy": "extreme_fear",
       "strategy_name": "Extreme Fear Contrarian",
       "strategy_description": "Buys when the Crypto Fear & Greed Index drops to 25 or below (Extreme Fear). Historically, extreme fear marks local bottoms because retail panic-sells while smart money accumulates. Backtest data (2018-2024) shows buying at F&G <= 20 yields a median 30-day return of +12% for BTC.",
       "strategy_edge": "Mean reversion from retail panic selling",
       "direction": "LONG",
-      "confidence": 0.66,
-      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-7.8%) = 0.66",
-      "entry_price": 0.13757,
-      "tp_price": 0.145824,
-      "sl_price": 0.130691,
+      "confidence": 0.65,
+      "confidence_explanation": "base=0.55 + fear=0.07(F&G=13) + momentum=0.03(24h=-6.5%) = 0.65",
+      "entry_price": 0.139169,
+      "tp_price": 0.147519,
+      "sl_price": 0.132211,
       "risk_reward_ratio": 1.2,
       "position_pct": 0.035,
-      "reason": "Fear & Greed = 13 (Extreme Fear), ADA -7.8% 24h",
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "reason": "Fear & Greed = 13 (Extreme Fear), ADA -6.5% 24h",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "data_source": "coingecko",
       "fg_value": 13,
       "fg_source": "alternative.me",
-      "change_24h_pct": -7.84
+      "change_24h_pct": -6.46
     }
   ],
   "active_picks": [
@@ -261,10 +261,10 @@
       "fg_source": "alternative.me",
       "change_24h_pct": -4.63,
       "status": "ACTIVE",
-      "current_price": 6.07,
-      "unrealized_pnl_pct": -1.62,
-      "unrealized_pnl_dollar": -5.67,
-      "last_checked_est": "2026-12-03T08:53:07 EST"
+      "current_price": 6.13,
+      "unrealized_pnl_pct": -0.65,
+      "unrealized_pnl_dollar": -2.28,
+      "last_checked_est": "2026-12-03T09:09:09 EST"
     },
     {
       "id": "fear_ETH_20261203_0409",
@@ -288,10 +288,10 @@
       "fg_source": "alternative.me",
       "change_24h_pct": -6.75,
       "status": "ACTIVE",
-      "current_price": 1550.12,
-      "unrealized_pnl_pct": -0.72,
-      "unrealized_pnl_dollar": -2.52,
-      "last_checked_est": "2026-12-03T08:53:07 EST"
+      "current_price": 1563.59,
+      "unrealized_pnl_pct": 0.15,
+      "unrealized_pnl_dollar": 0.53,
+      "last_checked_est": "2026-12-03T09:09:09 EST"
     },
     {
       "id": "fear_ADA_20261203_0442",
@@ -315,10 +315,10 @@
       "fg_source": "alternative.me",
       "change_24h_pct": -8.33,
       "status": "ACTIVE",
-      "current_price": 0.13757,
-      "unrealized_pnl_pct": 1.1,
-      "unrealized_pnl_dollar": 3.85,
-      "last_checked_est": "2026-12-03T08:53:07 EST"
+      "current_price": 0.139169,
+      "unrealized_pnl_pct": 2.27,
+      "unrealized_pnl_dollar": 7.95,
+      "last_checked_est": "2026-12-03T09:09:09 EST"
     },
     {
       "id": "fear_LINK_20261203_0442",
@@ -342,10 +342,10 @@
       "fg_source": "alternative.me",
       "change_24h_pct": -6.68,
       "status": "ACTIVE",
-      "current_price": 8.49,
-      "unrealized_pnl_pct": 1.92,
-      "unrealized_pnl_dollar": 6.72,
-      "last_checked_est": "2026-12-03T08:53:07 EST"
+      "current_price": 8.55,
+      "unrealized_pnl_pct": 2.64,
+      "unrealized_pnl_dollar": 9.24,
+      "last_checked_est": "2026-12-03T09:09:09 EST"
     },
     {
       "id": "fear_DOT_20261203_0452",
@@ -369,10 +369,10 @@
       "fg_source": "alternative.me",
       "change_24h_pct": -6.82,
       "status": "ACTIVE",
-      "current_price": 0.603845,
-      "unrealized_pnl_pct": -2.23,
-      "unrealized_pnl_dollar": -7.81,
-      "last_checked_est": "2026-12-03T08:53:07 EST"
+      "current_price": 0.611295,
+      "unrealized_pnl_pct": -1.02,
+      "unrealized_pnl_dollar": -3.57,
+      "last_checked_est": "2026-12-03T09:09:09 EST"
     },
     {
       "id": "fear_BTC_20261203_0508",
@@ -396,10 +396,10 @@
       "fg_source": "alternative.me",
       "change_24h_pct": -10.03,
       "status": "ACTIVE",
-      "current_price": 52569,
-      "unrealized_pnl_pct": -1.99,
-      "unrealized_pnl_dollar": -6.97,
-      "last_checked_est": "2026-12-03T08:53:07 EST"
+      "current_price": 53057,
+      "unrealized_pnl_pct": -1.08,
+      "unrealized_pnl_dollar": -3.78,
+      "last_checked_est": "2026-12-03T09:09:09 EST"
     },
     {
       "id": "fear_SOL_20261203_0608",
@@ -423,10 +423,10 @@
       "fg_source": "alternative.me",
       "change_24h_pct": -10.98,
       "status": "ACTIVE",
-      "current_price": 65.24,
-      "unrealized_pnl_pct": 1.41,
-      "unrealized_pnl_dollar": 4.94,
-      "last_checked_est": "2026-12-03T08:53:07 EST"
+      "current_price": 66.14,
+      "unrealized_pnl_pct": 2.81,
+      "unrealized_pnl_dollar": 9.84,
+      "last_checked_est": "2026-12-03T09:09:09 EST"
     },
     {
       "id": "fear_DOGE_20261203_0637",
@@ -450,10 +450,10 @@
       "fg_source": "alternative.me",
       "change_24h_pct": -8.25,
       "status": "ACTIVE",
-      "current_price": 0.054621,
-      "unrealized_pnl_pct": 1.07,
-      "unrealized_pnl_dollar": 3.75,
-      "last_checked_est": "2026-12-03T08:53:07 EST"
+      "current_price": 0.055165,
+      "unrealized_pnl_pct": 2.08,
+      "unrealized_pnl_dollar": 7.28,
+      "last_checked_est": "2026-12-03T09:09:09 EST"
     },
     {
       "id": "fear_XRP_20261203_0736",
@@ -477,10 +477,10 @@
       "fg_source": "alternative.me",
       "change_24h_pct": -8.77,
       "status": "ACTIVE",
-      "current_price": 0.867747,
-      "unrealized_pnl_pct": 1.14,
-      "unrealized_pnl_dollar": 3.99,
-      "last_checked_est": "2026-12-03T08:53:07 EST"
+      "current_price": 0.874006,
+      "unrealized_pnl_pct": 1.87,
+      "unrealized_pnl_dollar": 6.55,
+      "last_checked_est": "2026-12-03T09:09:09 EST"
     },
     {
       "id": "fear_BNB_20261203_0756",
@@ -504,10 +504,10 @@
       "fg_source": "alternative.me",
       "change_24h_pct": -11.28,
       "status": "ACTIVE",
-      "current_price": 511.26,
-      "unrealized_pnl_pct": 2.23,
-      "unrealized_pnl_dollar": 7.81,
-      "last_checked_est": "2026-12-03T08:53:07 EST"
+      "current_price": 515.23,
+      "unrealized_pnl_pct": 3.03,
+      "unrealized_pnl_dollar": 10.61,
+      "last_checked_est": "2026-12-03T09:09:09 EST"
     }
   ],
   "closed_picks_recent": [
@@ -1158,7 +1158,7 @@
     "losses": 378,
     "win_rate_pct": 41.0,
     "total_realized_pnl_dollar": -1190.26,
-    "total_unrealized_pnl_dollar": 8.09,
+    "total_unrealized_pnl_dollar": 42.37,
     "active_picks_count": 10
   },
   "metadata": {
@@ -1179,249 +1179,244 @@
   },
   "audit_trail": [
     {
-      "timestamp_est": "2026-12-03T08:53:06 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "RUN_START",
       "detail": "CLAWS OF DOOM v3.2.1"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:06 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "FEAR_GREED",
       "detail": "13 (Extreme Fear)",
       "source": "alternative.me"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:06 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PHASE",
       "detail": "Fetching prices from 5 API sources..."
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "API_CALL",
       "detail": "Binance BTCUSDT: HTTP 451",
       "status": "FAIL"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "API_CALL",
       "detail": "Binance ETHUSDT: HTTP 451",
       "status": "FAIL"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "API_CALL",
       "detail": "Binance SOLUSDT: HTTP 451",
       "status": "FAIL"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "API_CALL",
       "detail": "Binance BNBUSDT: HTTP 451",
       "status": "FAIL"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "API_CALL",
       "detail": "Binance XRPUSDT: HTTP 451",
       "status": "FAIL"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "API_CALL",
       "detail": "Binance DOGEUSDT: HTTP 451",
       "status": "FAIL"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "API_CALL",
       "detail": "Binance ADAUSDT: HTTP 451",
       "status": "FAIL"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "API_CALL",
       "detail": "Binance AVAXUSDT: HTTP 451",
       "status": "FAIL"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "API_CALL",
       "detail": "Binance LINKUSDT: HTTP 451",
       "status": "FAIL"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "API_CALL",
       "detail": "Binance DOTUSDT: HTTP 451",
       "status": "FAIL"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "API_CALL",
       "detail": "CoinGecko: 10 coins OK",
       "status": "OK"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PRICES_RESOLVED",
       "detail": "Source: coingecko, coins: ['BTC', 'ETH', 'SOL', 'BNB', 'XRP', 'DOGE', 'ADA', 'AVAX', 'LINK', 'DOT']"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PHASE",
       "detail": "Tracking active picks performance..."
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_TRACKED",
-      "detail": "AVAX LONG @ $6.07 \u2014 unrealized: -1.62%"
+      "detail": "AVAX LONG @ $6.13 \u2014 unrealized: -0.65%"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_TRACKED",
-      "detail": "ETH LONG @ $1,550.12 \u2014 unrealized: -0.72%"
+      "detail": "ETH LONG @ $1,563.59 \u2014 unrealized: +0.15%"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_TRACKED",
-      "detail": "ADA LONG @ $0.14 \u2014 unrealized: +1.10%"
+      "detail": "ADA LONG @ $0.14 \u2014 unrealized: +2.27%"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_TRACKED",
-      "detail": "LINK LONG @ $8.49 \u2014 unrealized: +1.92%"
+      "detail": "LINK LONG @ $8.55 \u2014 unrealized: +2.64%"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_TRACKED",
-      "detail": "DOT LONG @ $0.60 \u2014 unrealized: -2.23%"
+      "detail": "DOT LONG @ $0.61 \u2014 unrealized: -1.02%"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_TRACKED",
-      "detail": "BTC LONG @ $52,569.00 \u2014 unrealized: -1.99%"
+      "detail": "BTC LONG @ $53,057.00 \u2014 unrealized: -1.08%"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_TRACKED",
-      "detail": "SOL LONG @ $65.24 \u2014 unrealized: +1.41%"
+      "detail": "SOL LONG @ $66.14 \u2014 unrealized: +2.81%"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_TRACKED",
-      "detail": "DOGE LONG @ $0.05 \u2014 unrealized: +1.07%"
+      "detail": "DOGE LONG @ $0.06 \u2014 unrealized: +2.08%"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_TRACKED",
-      "detail": "XRP LONG @ $0.87 \u2014 unrealized: +1.14%"
+      "detail": "XRP LONG @ $0.87 \u2014 unrealized: +1.87%"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_TRACKED",
-      "detail": "BNB LONG @ $511.26 \u2014 unrealized: +2.23%"
+      "detail": "BNB LONG @ $515.23 \u2014 unrealized: +3.03%"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PHASE",
       "detail": "Running 6 strategies (3 long, 2 short, 1 carry)..."
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "STRATEGY_TRIGGERED",
       "detail": "extreme_fear: F&G=13 <= 25"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_GENERATED",
-      "detail": "extreme_fear BTC LONG @ $52,569.00, TP=$55,723.14 SL=$49,940.55, conf=0.68 (base=0.55 + fear=0.07(F&G=13) + momentum=0.06(24h=-12.1%) = 0.68)"
+      "detail": "extreme_fear BTC LONG @ $53,057.00, TP=$56,240.42 SL=$50,404.15, conf=0.68 (base=0.55 + fear=0.07(F&G=13) + momentum=0.05(24h=-10.9%) = 0.68)"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_GENERATED",
-      "detail": "extreme_fear ETH LONG @ $1,550.12, TP=$1,643.13 SL=$1,472.61, conf=0.66 (base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-7.6%) = 0.66)"
+      "detail": "extreme_fear ETH LONG @ $1,563.59, TP=$1,657.41 SL=$1,485.41, conf=0.65 (base=0.55 + fear=0.07(F&G=13) + momentum=0.03(24h=-6.3%) = 0.65)"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_GENERATED",
-      "detail": "extreme_fear SOL LONG @ $65.24, TP=$69.15 SL=$61.98, conf=0.67 (base=0.55 + fear=0.07(F&G=13) + momentum=0.05(24h=-9.9%) = 0.67)"
+      "detail": "extreme_fear SOL LONG @ $66.14, TP=$70.11 SL=$62.83, conf=0.66 (base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-8.3%) = 0.66)"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_GENERATED",
-      "detail": "extreme_fear BNB LONG @ $511.26, TP=$541.94 SL=$485.70, conf=0.67 (base=0.55 + fear=0.07(F&G=13) + momentum=0.05(24h=-9.3%) = 0.67)"
+      "detail": "extreme_fear BNB LONG @ $515.23, TP=$546.14 SL=$489.47, conf=0.66 (base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-8.2%) = 0.66)"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_GENERATED",
-      "detail": "extreme_fear XRP LONG @ $0.87, TP=$0.92 SL=$0.82, conf=0.66 (base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-7.6%) = 0.66)"
+      "detail": "extreme_fear XRP LONG @ $0.87, TP=$0.93 SL=$0.83, conf=0.66 (base=0.55 + fear=0.07(F&G=13) + momentum=0.03(24h=-6.8%) = 0.66)"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_GENERATED",
-      "detail": "extreme_fear DOGE LONG @ $0.05, TP=$0.06 SL=$0.05, conf=0.66 (base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-8.0%) = 0.66)"
+      "detail": "extreme_fear DOGE LONG @ $0.06, TP=$0.06 SL=$0.05, conf=0.66 (base=0.55 + fear=0.07(F&G=13) + momentum=0.03(24h=-6.8%) = 0.66)"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_GENERATED",
-      "detail": "extreme_fear ADA LONG @ $0.14, TP=$0.15 SL=$0.13, conf=0.66 (base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-7.8%) = 0.66)"
+      "detail": "extreme_fear ADA LONG @ $0.14, TP=$0.15 SL=$0.13, conf=0.65 (base=0.55 + fear=0.07(F&G=13) + momentum=0.03(24h=-6.5%) = 0.65)"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_GENERATED",
-      "detail": "extreme_fear AVAX LONG @ $6.07, TP=$6.43 SL=$5.77, conf=0.66 (base=0.55 + fear=0.07(F&G=13) + momentum=0.03(24h=-7.0%) = 0.66)"
+      "detail": "extreme_fear AVAX LONG @ $6.13, TP=$6.50 SL=$5.82, conf=0.65 (base=0.55 + fear=0.07(F&G=13) + momentum=0.03(24h=-5.9%) = 0.65)"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_GENERATED",
-      "detail": "extreme_fear LINK LONG @ $8.49, TP=$9.00 SL=$8.07, conf=0.65 (base=0.55 + fear=0.07(F&G=13) + momentum=0.03(24h=-5.4%) = 0.65)"
+      "detail": "extreme_fear LINK LONG @ $8.55, TP=$9.06 SL=$8.12, conf=0.64 (base=0.55 + fear=0.07(F&G=13) + momentum=0.02(24h=-4.4%) = 0.64)"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_GENERATED",
-      "detail": "extreme_fear DOT LONG @ $0.60, TP=$0.64 SL=$0.57, conf=0.67 (base=0.55 + fear=0.07(F&G=13) + momentum=0.05(24h=-10.1%) = 0.67)"
+      "detail": "extreme_fear DOT LONG @ $0.61, TP=$0.65 SL=$0.58, conf=0.67 (base=0.55 + fear=0.07(F&G=13) + momentum=0.04(24h=-8.8%) = 0.67)"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "PICK_GENERATED",
-      "detail": "crash_reversal BTC LONG @ $52,569.00, drop=-12.1%, conf=0.68"
+      "detail": "crash_reversal BTC LONG @ $53,057.00, drop=-10.9%, conf=0.68"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
-      "event": "PICK_GENERATED",
-      "detail": "crash_reversal DOT LONG @ $0.60, drop=-10.1%, conf=0.67"
-    },
-    {
-      "timestamp_est": "2026-12-03T08:53:07 EST",
+      "timestamp_est": "2026-12-03T09:09:09 EST",
       "event": "STRATEGY_SKIP",
       "detail": "momentum_breakout: F&G=13 < 50, not triggered"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:08 EST",
+      "timestamp_est": "2026-12-03T09:09:10 EST",
       "event": "STRATEGY_SKIP",
       "detail": "funding_rate_carry: no funding rate data"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:09 EST",
+      "timestamp_est": "2026-12-03T09:09:11 EST",
       "event": "STRATEGY_SKIP",
       "detail": "ema_bearish_cross: no bearish EMA crosses detected"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:09 EST",
+      "timestamp_est": "2026-12-03T09:09:11 EST",
       "event": "PICKS_FINAL",
       "detail": "8 picks generated"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:09 EST",
+      "timestamp_est": "2026-12-03T09:09:11 EST",
       "event": "HISTORY_SAVED",
       "detail": "500 total entries in history"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:09 EST",
+      "timestamp_est": "2026-12-03T09:09:11 EST",
       "event": "PERFORMANCE",
       "detail": "Active: 10, Closed: 641 (W:263/L:378), WR: 41.0%"
     },
     {
-      "timestamp_est": "2026-12-03T08:53:09 EST",
+      "timestamp_est": "2026-12-03T09:09:11 EST",
       "event": "RUN_COMPLETE",
       "detail": "8 picks saved to docs/picks.json"
     }
